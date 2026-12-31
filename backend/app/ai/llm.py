@@ -29,5 +29,4 @@ def generate_structured(prompt, schema: type[BaseModel], contents=None):
             response_schema=schema,
         ),
     )
-
     return schema.model_validate_json(resp.text)
